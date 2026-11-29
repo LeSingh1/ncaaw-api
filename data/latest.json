@@ -1,178 +1,226 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261128",
-  "count": 8,
+  "date": "20261129",
+  "count": 10,
   "games": [
     {
-      "id": "401918852",
-      "name": "Tennessee State Lady Tigers at South Carolina Gamecocks",
-      "shortName": "TNST @ SC",
-      "date": "2026-11-28T19:30Z",
+      "id": "401930980",
+      "name": "Alabama A&M Bulldogs at South Carolina Gamecocks",
+      "shortName": "AAMU @ SC",
+      "date": "2026-11-29T19:30Z",
       "state": "in",
-      "status": "9:06 - 2nd",
+      "status": "Halftime",
       "completed": false,
       "home": {
         "id": "2579",
         "abbr": "SC",
         "name": "South Carolina Gamecocks",
-        "score": "37"
+        "score": "60"
       },
       "away": {
-        "id": "2634",
-        "abbr": "TNST",
-        "name": "Tennessee State Lady Tigers",
-        "score": "9"
+        "id": "2010",
+        "abbr": "AAMU",
+        "name": "Alabama A&M Bulldogs",
+        "score": "15"
       }
     },
     {
-      "id": "401918005",
-      "name": "TCU Horned Frogs at Mississippi State Bulldogs",
-      "shortName": "TCU VS MSST",
-      "date": "2026-11-28T16:00Z",
+      "id": "401918846",
+      "name": "Texas Longhorns at Southeast Missouri State Redhawks",
+      "shortName": "TEX @ SEMO",
+      "date": "2026-11-29T20:00Z",
+      "state": "in",
+      "status": "8:01 - 2nd",
+      "completed": false,
+      "home": {
+        "id": "2546",
+        "abbr": "SEMO",
+        "name": "Southeast Missouri State Redhawks",
+        "score": "13"
+      },
+      "away": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "36"
+      }
+    },
+    {
+      "id": "401924635",
+      "name": "Memphis Tigers at Ole Miss Rebels",
+      "shortName": "MEM @ MISS",
+      "date": "2026-11-29T20:00Z",
+      "state": "in",
+      "status": "5:41 - 2nd",
+      "completed": false,
+      "home": {
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": "28"
+      },
+      "away": {
+        "id": "235",
+        "abbr": "MEM",
+        "name": "Memphis Tigers",
+        "score": "24"
+      }
+    },
+    {
+      "id": "401906083",
+      "name": "East Tennessee State Buccaneers at Louisville Cardinals",
+      "shortName": "ETSU @ LOU",
+      "date": "2026-11-29T17:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "344",
-        "abbr": "MSST",
-        "name": "Mississippi State Bulldogs",
-        "score": "74",
-        "winner": false
+        "id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": "73",
+        "winner": true
       },
       "away": {
-        "id": "2628",
-        "abbr": "TCU",
-        "name": "TCU Horned Frogs",
-        "score": "89",
-        "winner": true
+        "id": "2193",
+        "abbr": "ETSU",
+        "name": "East Tennessee State Buccaneers",
+        "score": "34",
+        "winner": false
       }
     },
     {
-      "id": "401915787",
-      "name": "VCU Rams at Ohio State Buckeyes",
-      "shortName": "VCU VS OSU",
-      "date": "2026-11-28T17:00Z",
+      "id": "401917934",
+      "name": "Iowa State Cyclones at USC Trojans",
+      "shortName": "ISU VS USC",
+      "date": "2026-11-29T18:30Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": "94",
+        "id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": "90",
         "winner": true
       },
       "away": {
-        "id": "2670",
-        "abbr": "VCU",
-        "name": "VCU Rams",
-        "score": "60",
+        "id": "66",
+        "abbr": "ISU",
+        "name": "Iowa State Cyclones",
+        "score": "59",
         "winner": false
       }
     },
     {
-      "id": "401915881",
-      "name": "South Dakota State Jackrabbits at Kentucky Wildcats",
-      "shortName": "SDST VS UK",
-      "date": "2026-11-28T20:30Z",
+      "id": "401918833",
+      "name": "Georgia State Panthers at Vanderbilt Commodores",
+      "shortName": "GAST @ VAN",
+      "date": "2026-11-29T18:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
+        "score": "88",
+        "winner": true
+      },
+      "away": {
+        "id": "2247",
+        "abbr": "GAST",
+        "name": "Georgia State Panthers",
+        "score": "34",
+        "winner": false
+      }
+    },
+    {
+      "id": "401927838",
+      "name": "Massachusetts Minutewomen at Washington Huskies",
+      "shortName": "MASS VS WASH",
+      "date": "2026-11-29T18:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": "82",
+        "winner": true
+      },
+      "away": {
+        "id": "113",
+        "abbr": "MASS",
+        "name": "Massachusetts Minutewomen",
+        "score": "52",
+        "winner": false
+      }
+    },
+    {
+      "id": "401921244",
+      "name": "Illinois Fighting Illini at Saint Joseph's Hawks",
+      "shortName": "ILL VS JOES",
+      "date": "2026-11-29T16:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "2603",
+        "abbr": "JOES",
+        "name": "Saint Joseph's Hawks",
+        "score": "59",
+        "winner": false
+      },
+      "away": {
+        "id": "356",
+        "abbr": "ILL",
+        "name": "Illinois Fighting Illini",
+        "score": "73",
+        "winner": true
+      }
+    },
+    {
+      "id": "401906096",
+      "name": "Brown Bears at North Carolina Tar Heels",
+      "shortName": "BRWN @ UNC",
+      "date": "2026-11-29T21:00Z",
       "state": "pre",
-      "status": "11/28 - 3:30 PM EST",
+      "status": "11/29 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
+        "id": "153",
+        "abbr": "UNC",
+        "name": "North Carolina Tar Heels",
         "score": "0"
       },
       "away": {
-        "id": "2571",
-        "abbr": "SDST",
-        "name": "South Dakota State Jackrabbits",
+        "id": "225",
+        "abbr": "BRWN",
+        "name": "Brown Bears",
         "score": "0"
       }
     },
     {
-      "id": "401918920",
-      "name": "Maryland Terrapins at Towson Tigers",
-      "shortName": "MD @ TOW",
-      "date": "2026-11-28T21:00Z",
+      "id": "401918899",
+      "name": "Pennsylvania Quakers at UCLA Bruins",
+      "shortName": "PENN @ UCLA",
+      "date": "2026-11-29T22:00Z",
       "state": "pre",
-      "status": "11/28 - 4:00 PM EST",
+      "status": "11/29 - 5:00 PM EST",
       "completed": false,
       "home": {
-        "id": "119",
-        "abbr": "TOW",
-        "name": "Towson Tigers",
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
         "score": "0"
       },
       "away": {
-        "id": "120",
-        "abbr": "MD",
-        "name": "Maryland Terrapins",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401912972",
-      "name": "NC State Wolfpack at LSU Tigers",
-      "shortName": "NCSU VS LSU",
-      "date": "2026-11-28T21:30Z",
-      "state": "pre",
-      "status": "11/28 - 4:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": "0"
-      },
-      "away": {
-        "id": "152",
-        "abbr": "NCSU",
-        "name": "NC State Wolfpack",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401911741",
-      "name": "Duke Blue Devils at UConn Huskies",
-      "shortName": "DUKE VS CONN",
-      "date": "2026-11-29T00:00Z",
-      "state": "pre",
-      "status": "11/28 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "0"
-      },
-      "away": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921214",
-      "name": "Baylor Bears at Seton Hall Pirates",
-      "shortName": "BAY VS HALL",
-      "date": "2026-11-29T01:00Z",
-      "state": "pre",
-      "status": "11/28 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2550",
-        "abbr": "HALL",
-        "name": "Seton Hall Pirates",
-        "score": "0"
-      },
-      "away": {
-        "id": "239",
-        "abbr": "BAY",
-        "name": "Baylor Bears",
+        "id": "219",
+        "abbr": "PENN",
+        "name": "Pennsylvania Quakers",
         "score": "0"
       }
     }
