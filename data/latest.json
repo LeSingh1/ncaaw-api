@@ -1,227 +1,53 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261129",
-  "count": 10,
+  "date": "20261130",
+  "count": 2,
   "games": [
     {
-      "id": "401930980",
-      "name": "Alabama A&M Bulldogs at South Carolina Gamecocks",
-      "shortName": "AAMU @ SC",
-      "date": "2026-11-29T19:30Z",
-      "state": "in",
-      "status": "Halftime",
-      "completed": false,
-      "home": {
-        "id": "2579",
-        "abbr": "SC",
-        "name": "South Carolina Gamecocks",
-        "score": "60"
-      },
-      "away": {
-        "id": "2010",
-        "abbr": "AAMU",
-        "name": "Alabama A&M Bulldogs",
-        "score": "15"
-      }
-    },
-    {
-      "id": "401918846",
-      "name": "Texas Longhorns at Southeast Missouri State Redhawks",
-      "shortName": "TEX @ SEMO",
-      "date": "2026-11-29T20:00Z",
-      "state": "in",
-      "status": "8:01 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "2546",
-        "abbr": "SEMO",
-        "name": "Southeast Missouri State Redhawks",
-        "score": "13"
-      },
-      "away": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": "36"
-      }
-    },
-    {
-      "id": "401924635",
-      "name": "Memphis Tigers at Ole Miss Rebels",
-      "shortName": "MEM @ MISS",
-      "date": "2026-11-29T20:00Z",
-      "state": "in",
-      "status": "5:41 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "score": "28"
-      },
-      "away": {
-        "id": "235",
-        "abbr": "MEM",
-        "name": "Memphis Tigers",
-        "score": "24"
-      }
-    },
-    {
-      "id": "401906083",
-      "name": "East Tennessee State Buccaneers at Louisville Cardinals",
-      "shortName": "ETSU @ LOU",
-      "date": "2026-11-29T17:00Z",
+      "id": "401927071",
+      "name": "Southern Indiana Screaming Eagles at Michigan Wolverines",
+      "shortName": "USI @ MICH",
+      "date": "2026-12-01T00:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": "73",
+        "id": "130",
+        "abbr": "MICH",
+        "name": "Michigan Wolverines",
+        "score": "96",
         "winner": true
       },
       "away": {
-        "id": "2193",
-        "abbr": "ETSU",
-        "name": "East Tennessee State Buccaneers",
-        "score": "34",
+        "id": "88",
+        "abbr": "USI",
+        "name": "Southern Indiana Screaming Eagles",
+        "score": "48",
         "winner": false
       }
     },
     {
-      "id": "401917934",
-      "name": "Iowa State Cyclones at USC Trojans",
-      "shortName": "ISU VS USC",
-      "date": "2026-11-29T18:30Z",
+      "id": "401907168",
+      "name": "Coppin State Eagles at West Virginia Mountaineers",
+      "shortName": "COPP @ WVU",
+      "date": "2026-12-01T00:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": "90",
-        "winner": true
-      },
-      "away": {
-        "id": "66",
-        "abbr": "ISU",
-        "name": "Iowa State Cyclones",
-        "score": "59",
-        "winner": false
-      }
-    },
-    {
-      "id": "401918833",
-      "name": "Georgia State Panthers at Vanderbilt Commodores",
-      "shortName": "GAST @ VAN",
-      "date": "2026-11-29T18:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
-        "score": "88",
-        "winner": true
-      },
-      "away": {
-        "id": "2247",
-        "abbr": "GAST",
-        "name": "Georgia State Panthers",
-        "score": "34",
-        "winner": false
-      }
-    },
-    {
-      "id": "401927838",
-      "name": "Massachusetts Minutewomen at Washington Huskies",
-      "shortName": "MASS VS WASH",
-      "date": "2026-11-29T18:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
+        "id": "277",
+        "abbr": "WVU",
+        "name": "West Virginia Mountaineers",
         "score": "82",
         "winner": true
       },
       "away": {
-        "id": "113",
-        "abbr": "MASS",
-        "name": "Massachusetts Minutewomen",
-        "score": "52",
+        "id": "2154",
+        "abbr": "COPP",
+        "name": "Coppin State Eagles",
+        "score": "30",
         "winner": false
-      }
-    },
-    {
-      "id": "401921244",
-      "name": "Illinois Fighting Illini at Saint Joseph's Hawks",
-      "shortName": "ILL VS JOES",
-      "date": "2026-11-29T16:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "2603",
-        "abbr": "JOES",
-        "name": "Saint Joseph's Hawks",
-        "score": "59",
-        "winner": false
-      },
-      "away": {
-        "id": "356",
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
-        "score": "73",
-        "winner": true
-      }
-    },
-    {
-      "id": "401906096",
-      "name": "Brown Bears at North Carolina Tar Heels",
-      "shortName": "BRWN @ UNC",
-      "date": "2026-11-29T21:00Z",
-      "state": "pre",
-      "status": "11/29 - 4:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "153",
-        "abbr": "UNC",
-        "name": "North Carolina Tar Heels",
-        "score": "0"
-      },
-      "away": {
-        "id": "225",
-        "abbr": "BRWN",
-        "name": "Brown Bears",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401918899",
-      "name": "Pennsylvania Quakers at UCLA Bruins",
-      "shortName": "PENN @ UCLA",
-      "date": "2026-11-29T22:00Z",
-      "state": "pre",
-      "status": "11/29 - 5:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
-        "score": "0"
-      },
-      "away": {
-        "id": "219",
-        "abbr": "PENN",
-        "name": "Pennsylvania Quakers",
-        "score": "0"
       }
     }
   ]
