@@ -1,53 +1,154 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261130",
-  "count": 2,
+  "date": "20261202",
+  "count": 7,
   "games": [
     {
-      "id": "401927071",
-      "name": "Southern Indiana Screaming Eagles at Michigan Wolverines",
-      "shortName": "USI @ MICH",
-      "date": "2026-12-01T00:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
+      "id": "401911742",
+      "name": "UNLV Lady Rebels at UConn Huskies",
+      "shortName": "UNLV @ CONN",
+      "date": "2026-12-02T23:30Z",
+      "state": "pre",
+      "status": "12/2 - 6:30 PM EST",
+      "completed": false,
       "home": {
-        "id": "130",
-        "abbr": "MICH",
-        "name": "Michigan Wolverines",
-        "score": "96",
-        "winner": true
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "0"
       },
       "away": {
-        "id": "88",
-        "abbr": "USI",
-        "name": "Southern Indiana Screaming Eagles",
-        "score": "48",
-        "winner": false
+        "id": "2439",
+        "abbr": "UNLV",
+        "name": "UNLV Lady Rebels",
+        "score": "0"
       }
     },
     {
-      "id": "401907168",
-      "name": "Coppin State Eagles at West Virginia Mountaineers",
-      "shortName": "COPP @ WVU",
-      "date": "2026-12-01T00:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
+      "id": "401927083",
+      "name": "Akron Zips at Ohio State Buckeyes",
+      "shortName": "AKR @ OSU",
+      "date": "2026-12-02T23:30Z",
+      "state": "pre",
+      "status": "12/2 - 6:30 PM EST",
+      "completed": false,
       "home": {
-        "id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
-        "score": "82",
-        "winner": true
+        "id": "194",
+        "abbr": "OSU",
+        "name": "Ohio State Buckeyes",
+        "score": "0"
       },
       "away": {
-        "id": "2154",
-        "abbr": "COPP",
-        "name": "Coppin State Eagles",
-        "score": "30",
-        "winner": false
+        "id": "2006",
+        "abbr": "AKR",
+        "name": "Akron Zips",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401906097",
+      "name": "LSU Tigers at North Carolina Tar Heels",
+      "shortName": "LSU @ UNC",
+      "date": "2026-12-03T00:15Z",
+      "state": "pre",
+      "status": "12/2 - 7:15 PM EST",
+      "completed": false,
+      "home": {
+        "id": "153",
+        "abbr": "UNC",
+        "name": "North Carolina Tar Heels",
+        "score": "0"
+      },
+      "away": {
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401913740",
+      "name": "NC State Wolfpack at Ole Miss Rebels",
+      "shortName": "NCSU @ MISS",
+      "date": "2026-12-03T00:15Z",
+      "state": "pre",
+      "status": "12/2 - 7:15 PM EST",
+      "completed": false,
+      "home": {
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": "0"
+      },
+      "away": {
+        "id": "152",
+        "abbr": "NCSU",
+        "name": "NC State Wolfpack",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918469",
+      "name": "Baylor Bears at North Texas Mean Green",
+      "shortName": "BAY @ UNT",
+      "date": "2026-12-03T00:30Z",
+      "state": "pre",
+      "status": "12/2 - 7:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "249",
+        "abbr": "UNT",
+        "name": "North Texas Mean Green",
+        "score": "0"
+      },
+      "away": {
+        "id": "239",
+        "abbr": "BAY",
+        "name": "Baylor Bears",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918730",
+      "name": "St. Thomas Tommies at Minnesota Golden Gophers",
+      "shortName": "STMN @ MINN",
+      "date": "2026-12-03T01:00Z",
+      "state": "pre",
+      "status": "12/2 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "135",
+        "abbr": "MINN",
+        "name": "Minnesota Golden Gophers",
+        "score": "0"
+      },
+      "away": {
+        "id": "2900",
+        "abbr": "STMN",
+        "name": "St. Thomas Tommies",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401906084",
+      "name": "Louisville Cardinals at Texas Longhorns",
+      "shortName": "LOU @ TEX",
+      "date": "2026-12-03T02:15Z",
+      "state": "pre",
+      "status": "12/2 - 9:15 PM EST",
+      "completed": false,
+      "home": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "0"
+      },
+      "away": {
+        "id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": "0"
       }
     }
   ]
