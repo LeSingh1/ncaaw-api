@@ -1,134 +1,281 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261205",
-  "count": 6,
+  "date": "20261206",
+  "count": 13,
   "games": [
     {
-      "id": "401927072",
-      "name": "Oklahoma Sooners at Michigan Wolverines",
-      "shortName": "OU VS MICH",
-      "date": "2026-12-05T19:00Z",
+      "id": "401912973",
+      "name": "LSU Tigers at Northwestern State Lady Demons",
+      "shortName": "LSU @ NWST",
+      "date": "2026-12-06T20:00Z",
       "state": "in",
-      "status": "4:12 - 3rd",
+      "status": "7:10 - 2nd",
       "completed": false,
       "home": {
-        "id": "130",
-        "abbr": "MICH",
-        "name": "Michigan Wolverines",
-        "score": "82"
+        "id": "2466",
+        "abbr": "NWST",
+        "name": "Northwestern State Lady Demons",
+        "score": "17"
       },
       "away": {
-        "id": "201",
-        "abbr": "OU",
-        "name": "Oklahoma Sooners",
-        "score": "42"
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": "34"
       }
     },
     {
-      "id": "401921851",
-      "name": "Illinois Fighting Illini at Wisconsin Badgers",
-      "shortName": "ILL @ WIS",
-      "date": "2026-12-05T20:00Z",
+      "id": "401918258",
+      "name": "Virginia Tech Hokies at Duke Blue Devils",
+      "shortName": "VT @ DUKE",
+      "date": "2026-12-06T19:00Z",
       "state": "in",
-      "status": "7:46 - 2nd",
+      "status": "6:56 - 4th",
       "completed": false,
       "home": {
-        "id": "275",
-        "abbr": "WIS",
-        "name": "Wisconsin Badgers",
-        "score": "19"
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "score": "53"
       },
       "away": {
-        "id": "356",
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
-        "score": "22"
+        "id": "259",
+        "abbr": "VT",
+        "name": "Virginia Tech Hokies",
+        "score": "54"
       }
     },
     {
-      "id": "401921849",
-      "name": "Ohio State Buckeyes at Rutgers Scarlet Knights",
-      "shortName": "OSU @ RUTG",
-      "date": "2026-12-05T17:00Z",
+      "id": "401926097",
+      "name": "Bellarmine Knights at Kentucky Wildcats",
+      "shortName": "BELL @ UK",
+      "date": "2026-12-06T19:00Z",
+      "state": "in",
+      "status": "7:05 - 4th",
+      "completed": false,
+      "home": {
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "score": "72"
+      },
+      "away": {
+        "id": "91",
+        "abbr": "BELL",
+        "name": "Bellarmine Knights",
+        "score": "37"
+      }
+    },
+    {
+      "id": "401918835",
+      "name": "South Alabama Jaguars at Vanderbilt Commodores",
+      "shortName": "USA @ VAN",
+      "date": "2026-12-06T19:00Z",
+      "state": "in",
+      "status": "9:41 - 4th",
+      "completed": false,
+      "home": {
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
+        "score": "71"
+      },
+      "away": {
+        "id": "6",
+        "abbr": "USA",
+        "name": "South Alabama Jaguars",
+        "score": "20"
+      }
+    },
+    {
+      "id": "401921852",
+      "name": "Minnesota Golden Gophers at Purdue Boilermakers",
+      "shortName": "MINN @ PUR",
+      "date": "2026-12-06T19:00Z",
+      "state": "in",
+      "status": "6:17 - 4th",
+      "completed": false,
+      "home": {
+        "id": "2509",
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
+        "score": "57"
+      },
+      "away": {
+        "id": "135",
+        "abbr": "MINN",
+        "name": "Minnesota Golden Gophers",
+        "score": "69"
+      }
+    },
+    {
+      "id": "401918651",
+      "name": "UL Monroe Warhawks at Ole Miss Rebels",
+      "shortName": "ULM @ MISS",
+      "date": "2026-12-06T20:00Z",
+      "state": "in",
+      "status": "5:21 - 2nd",
+      "completed": false,
+      "home": {
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": "38"
+      },
+      "away": {
+        "id": "2433",
+        "abbr": "ULM",
+        "name": "UL Monroe Warhawks",
+        "score": "10"
+      }
+    },
+    {
+      "id": "401906098",
+      "name": "Elon Phoenix at North Carolina Tar Heels",
+      "shortName": "ELON @ UNC",
+      "date": "2026-12-06T19:00Z",
+      "state": "in",
+      "status": "7:22 - 4th",
+      "completed": false,
+      "home": {
+        "id": "153",
+        "abbr": "UNC",
+        "name": "North Carolina Tar Heels",
+        "score": "59"
+      },
+      "away": {
+        "id": "2210",
+        "abbr": "ELON",
+        "name": "Elon Phoenix",
+        "score": "51"
+      }
+    },
+    {
+      "id": "401918470",
+      "name": "UTSA Roadrunners at Baylor Bears",
+      "shortName": "UTSA @ BAY",
+      "date": "2026-12-06T20:00Z",
+      "state": "in",
+      "status": "6:36 - 2nd",
+      "completed": false,
+      "home": {
+        "id": "239",
+        "abbr": "BAY",
+        "name": "Baylor Bears",
+        "score": "21"
+      },
+      "away": {
+        "id": "2636",
+        "abbr": "UTSA",
+        "name": "UTSA Roadrunners",
+        "score": "16"
+      }
+    },
+    {
+      "id": "401918256",
+      "name": "Florida State Seminoles at Notre Dame Fighting Irish",
+      "shortName": "FSU @ ND",
+      "date": "2026-12-06T17:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "164",
-        "abbr": "RUTG",
-        "name": "Rutgers Scarlet Knights",
-        "score": "49",
-        "winner": false
-      },
-      "away": {
-        "id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": "54",
+        "id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": "83",
         "winner": true
+      },
+      "away": {
+        "id": "52",
+        "abbr": "FSU",
+        "name": "Florida State Seminoles",
+        "score": "61",
+        "winner": false
       }
     },
     {
-      "id": "401911743",
-      "name": "UConn Huskies at Maryland Terrapins",
-      "shortName": "CONN VS MD",
-      "date": "2026-12-05T21:30Z",
+      "id": "401907095",
+      "name": "Oklahoma State Cowgirls at South Carolina Gamecocks",
+      "shortName": "OKST @ SC",
+      "date": "2026-12-06T21:00Z",
       "state": "pre",
-      "status": "12/5 - 4:30 PM EST",
+      "status": "12/6 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "120",
-        "abbr": "MD",
-        "name": "Maryland Terrapins",
+        "id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
         "score": "0"
       },
       "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921850",
-      "name": "USC Trojans at Washington Huskies",
-      "shortName": "USC @ WASH",
-      "date": "2026-12-05T23:00Z",
-      "state": "pre",
-      "status": "12/5 - 6:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
-        "score": "0"
-      },
-      "away": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
+        "id": "197",
+        "abbr": "OKST",
+        "name": "Oklahoma State Cowgirls",
         "score": "0"
       }
     },
     {
-      "id": "401921848",
-      "name": "Nebraska Cornhuskers at Iowa Hawkeyes",
-      "shortName": "NEB @ IOWA",
-      "date": "2026-12-05T23:00Z",
+      "id": "401906085",
+      "name": "Eastern Kentucky Colonels at Louisville Cardinals",
+      "shortName": "EKU @ LOU",
+      "date": "2026-12-06T21:00Z",
       "state": "pre",
-      "status": "12/5 - 6:00 PM EST",
+      "status": "12/6 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
+        "id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
         "score": "0"
       },
       "away": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
+        "id": "2198",
+        "abbr": "EKU",
+        "name": "Eastern Kentucky Colonels",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918007",
+      "name": "TCU Horned Frogs at Texas Longhorns",
+      "shortName": "TCU VS TEX",
+      "date": "2026-12-06T22:00Z",
+      "state": "pre",
+      "status": "12/6 - 5:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "0"
+      },
+      "away": {
+        "id": "2628",
+        "abbr": "TCU",
+        "name": "TCU Horned Frogs",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401921854",
+      "name": "UCLA Bruins at Oregon Ducks",
+      "shortName": "UCLA @ ORE",
+      "date": "2026-12-06T23:00Z",
+      "state": "pre",
+      "status": "12/6 - 6:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "2483",
+        "abbr": "ORE",
+        "name": "Oregon Ducks",
+        "score": "0"
+      },
+      "away": {
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
         "score": "0"
       }
     }
