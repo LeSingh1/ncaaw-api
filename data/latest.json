@@ -1,212 +1,49 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261209",
-  "count": 9,
+  "date": "20261211",
+  "count": 2,
   "games": [
     {
-      "id": "401906086",
-      "name": "Louisville Cardinals at Kentucky Wildcats",
-      "shortName": "LOU @ UK",
-      "date": "2026-12-10T02:00Z",
-      "state": "in",
-      "status": "7:46 - 3rd",
+      "id": "401921855",
+      "name": "Michigan Wolverines at Maryland Terrapins",
+      "shortName": "MICH @ MD",
+      "date": "2026-12-12T00:00Z",
+      "state": "pre",
+      "status": "12/11 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "score": "22"
+        "id": "120",
+        "abbr": "MD",
+        "name": "Maryland Terrapins",
+        "score": "0"
       },
       "away": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": "30"
+        "id": "130",
+        "abbr": "MICH",
+        "name": "Michigan Wolverines",
+        "score": "0"
       }
     },
     {
-      "id": "401911744",
-      "name": "UConn Huskies at Notre Dame Fighting Irish",
-      "shortName": "CONN @ ND",
-      "date": "2026-12-10T00:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
+      "id": "401918900",
+      "name": "Cal State Bakersfield Roadrunners at UCLA Bruins",
+      "shortName": "CSUB @ UCLA",
+      "date": "2026-12-12T03:00Z",
+      "state": "pre",
+      "status": "12/11 - 10:00 PM EST",
+      "completed": false,
       "home": {
-        "id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": "74",
-        "winner": true
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
+        "score": "0"
       },
       "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "70",
-        "winner": false
-      }
-    },
-    {
-      "id": "401917936",
-      "name": "Iowa State Cyclones at Iowa Hawkeyes",
-      "shortName": "ISU @ IOWA",
-      "date": "2026-12-10T01:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": "65",
-        "winner": true
-      },
-      "away": {
-        "id": "66",
-        "abbr": "ISU",
-        "name": "Iowa State Cyclones",
-        "score": "51",
-        "winner": false
-      }
-    },
-    {
-      "id": "401918836",
-      "name": "Vanderbilt Commodores at Davidson Wildcats",
-      "shortName": "VAN @ DAV",
-      "date": "2026-12-09T22:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "2166",
-        "abbr": "DAV",
-        "name": "Davidson Wildcats",
-        "score": "66",
-        "winner": false
-      },
-      "away": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
-        "score": "82",
-        "winner": true
-      }
-    },
-    {
-      "id": "401918912",
-      "name": "Northern Iowa Panthers at Minnesota Golden Gophers",
-      "shortName": "UNI @ MINN",
-      "date": "2026-12-10T01:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
-        "score": "84",
-        "winner": true
-      },
-      "away": {
-        "id": "2460",
-        "abbr": "UNI",
-        "name": "Northern Iowa Panthers",
-        "score": "46",
-        "winner": false
-      }
-    },
-    {
-      "id": "401927084",
-      "name": "Grand Valley State Lakers at Ohio State Buckeyes",
-      "shortName": "GVSU @ OSU",
-      "date": "2026-12-09T23:30Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": "93",
-        "winner": true
-      },
-      "away": {
-        "id": "125",
-        "abbr": "GVSU",
-        "name": "Grand Valley State Lakers",
-        "score": "57",
-        "winner": false
-      }
-    },
-    {
-      "id": "401928017",
-      "name": "SIU Edwardsville Cougars at Oklahoma Sooners",
-      "shortName": "SIUE @ OU",
-      "date": "2026-12-10T00:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "201",
-        "abbr": "OU",
-        "name": "Oklahoma Sooners",
-        "score": "99",
-        "winner": true
-      },
-      "away": {
-        "id": "2565",
-        "abbr": "SIUE",
-        "name": "SIU Edwardsville Cougars",
-        "score": "43",
-        "winner": false
-      }
-    },
-    {
-      "id": "401916021",
-      "name": "App State Mountaineers at Virginia Tech Hokies",
-      "shortName": "APP @ VT",
-      "date": "2026-12-09T23:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "259",
-        "abbr": "VT",
-        "name": "Virginia Tech Hokies",
-        "score": "96",
-        "winner": true
-      },
-      "away": {
-        "id": "2026",
-        "abbr": "APP",
-        "name": "App State Mountaineers",
-        "score": "50",
-        "winner": false
-      }
-    },
-    {
-      "id": "401918471",
-      "name": "Texas Southern Tigers at Baylor Bears",
-      "shortName": "TXSO @ BAY",
-      "date": "2026-12-09T17:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "239",
-        "abbr": "BAY",
-        "name": "Baylor Bears",
-        "score": "115",
-        "winner": true
-      },
-      "away": {
-        "id": "2640",
-        "abbr": "TXSO",
-        "name": "Texas Southern Tigers",
-        "score": "51",
-        "winner": false
+        "id": "2934",
+        "abbr": "CSUB",
+        "name": "Cal State Bakersfield Roadrunners",
+        "score": "0"
       }
     }
   ]
