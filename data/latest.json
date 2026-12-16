@@ -9,20 +9,22 @@
       "name": "Little Rock Trojans at Texas Longhorns",
       "shortName": "LR @ TEX",
       "date": "2026-12-16T17:00Z",
-      "state": "pre",
-      "status": "12/16 - 12:00 PM EST",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "home": {
         "id": "251",
         "abbr": "TEX",
         "name": "Texas Longhorns",
-        "score": "0"
+        "score": "99",
+        "winner": true
       },
       "away": {
         "id": "2031",
         "abbr": "LR",
         "name": "Little Rock Trojans",
-        "score": "0"
+        "score": "49",
+        "winner": false
       }
     },
     {
