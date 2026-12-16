@@ -1,90 +1,132 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261215",
-  "count": 4,
+  "date": "20261216",
+  "count": 6,
   "games": [
     {
-      "id": "401912975",
-      "name": "Stonehill Skyhawks at LSU Tigers",
-      "shortName": "STO @ LSU",
-      "date": "2026-12-15T17:00Z",
+      "id": "401918848",
+      "name": "Little Rock Trojans at Texas Longhorns",
+      "shortName": "LR @ TEX",
+      "date": "2026-12-16T17:00Z",
       "state": "pre",
-      "status": "12/15 - 12:00 PM EST",
+      "status": "12/16 - 12:00 PM EST",
       "completed": false,
       "home": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
         "score": "0"
       },
       "away": {
-        "id": "284",
-        "abbr": "STO",
-        "name": "Stonehill Skyhawks",
+        "id": "2031",
+        "abbr": "LR",
+        "name": "Little Rock Trojans",
         "score": "0"
       }
     },
     {
-      "id": "401919652",
-      "name": "Ole Miss Rebels at Norfolk State Spartans",
-      "shortName": "MISS @ NORF",
-      "date": "2026-12-16T00:00Z",
+      "id": "401927085",
+      "name": "Miami (OH) RedHawks at Ohio State Buckeyes",
+      "shortName": "M-OH @ OSU",
+      "date": "2026-12-16T23:30Z",
       "state": "pre",
-      "status": "12/15 - 7:00 PM EST",
+      "status": "12/16 - 6:30 PM EST",
       "completed": false,
       "home": {
-        "id": "2450",
-        "abbr": "NORF",
-        "name": "Norfolk State Spartans",
+        "id": "194",
+        "abbr": "OSU",
+        "name": "Ohio State Buckeyes",
         "score": "0"
       },
       "away": {
-        "id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
+        "id": "193",
+        "abbr": "M-OH",
+        "name": "Miami (OH) RedHawks",
         "score": "0"
       }
     },
     {
-      "id": "401907172",
-      "name": "Robert Morris Colonials at West Virginia Mountaineers",
-      "shortName": "RMU @ WVU",
-      "date": "2026-12-16T00:00Z",
+      "id": "401913808",
+      "name": "UAlbany Great Danes at South Carolina Gamecocks",
+      "shortName": "UALB @ SC",
+      "date": "2026-12-17T00:00Z",
       "state": "pre",
-      "status": "12/15 - 7:00 PM EST",
+      "status": "12/16 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
+        "id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
         "score": "0"
       },
       "away": {
-        "id": "2523",
-        "abbr": "RMU",
-        "name": "Robert Morris Colonials",
+        "id": "399",
+        "abbr": "UALB",
+        "name": "UAlbany Great Danes",
         "score": "0"
       }
     },
     {
-      "id": "401918913",
-      "name": "Mercyhurst Lakers at Minnesota Golden Gophers",
-      "shortName": "MERC @ MINN",
-      "date": "2026-12-16T01:00Z",
+      "id": "401915912",
+      "name": "Duke Blue Devils at UCLA Bruins",
+      "shortName": "DUKE VS UCLA",
+      "date": "2026-12-17T00:00Z",
       "state": "pre",
-      "status": "12/15 - 8:00 PM EST",
+      "status": "12/16 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
         "score": "0"
       },
       "away": {
-        "id": "2385",
-        "abbr": "MERC",
-        "name": "Mercyhurst Lakers",
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401923017",
+      "name": "Creighton Bluejays at UConn Huskies",
+      "shortName": "CREI @ CONN",
+      "date": "2026-12-17T00:00Z",
+      "state": "pre",
+      "status": "12/16 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "0"
+      },
+      "away": {
+        "id": "156",
+        "abbr": "CREI",
+        "name": "Creighton Bluejays",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401913732",
+      "name": "Miami Hurricanes at USC Trojans",
+      "shortName": "MIA VS USC",
+      "date": "2026-12-17T02:30Z",
+      "state": "pre",
+      "status": "12/16 - 9:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": "0"
+      },
+      "away": {
+        "id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
         "score": "0"
       }
     }
