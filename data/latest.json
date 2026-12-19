@@ -1,90 +1,90 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261218",
+  "date": "20261219",
   "count": 4,
   "games": [
     {
-      "id": "401916042",
-      "name": "UMBC Retrievers at Maryland Terrapins",
-      "shortName": "UMBC @ MD",
-      "date": "2026-12-18T16:00Z",
-      "state": "in",
-      "status": "6:14 - 4th",
-      "completed": false,
-      "home": {
-        "id": "120",
-        "abbr": "MD",
-        "name": "Maryland Terrapins",
-        "score": "72"
-      },
-      "away": {
-        "id": "2378",
-        "abbr": "UMBC",
-        "name": "UMBC Retrievers",
-        "score": "49"
-      }
-    },
-    {
-      "id": "401912962",
-      "name": "Baylor Bears at Tennessee Lady Volunteers",
-      "shortName": "BAY VS TENN",
-      "date": "2026-12-18T23:00Z",
+      "id": "401918266",
+      "name": "Wake Forest Demon Deacons at Virginia Tech Hokies",
+      "shortName": "WAKE @ VT",
+      "date": "2026-12-19T19:00Z",
       "state": "pre",
-      "status": "12/18 - 6:00 PM EST",
+      "status": "12/19 - 2:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Lady Volunteers",
+        "id": "259",
+        "abbr": "VT",
+        "name": "Virginia Tech Hokies",
         "score": "0"
       },
       "away": {
-        "id": "239",
-        "abbr": "BAY",
-        "name": "Baylor Bears",
+        "id": "154",
+        "abbr": "WAKE",
+        "name": "Wake Forest Demon Deacons",
         "score": "0"
       }
     },
     {
-      "id": "401927065",
-      "name": "Western Illinois Leathernecks at Illinois Fighting Illini",
-      "shortName": "WIU @ ILL",
-      "date": "2026-12-19T00:00Z",
+      "id": "401915935",
+      "name": "Texas Longhorns at Duke Blue Devils",
+      "shortName": "TEX VS DUKE",
+      "date": "2026-12-19T23:00Z",
       "state": "pre",
-      "status": "12/18 - 7:00 PM EST",
+      "status": "12/19 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "356",
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
         "score": "0"
       },
       "away": {
-        "id": "2710",
-        "abbr": "WIU",
-        "name": "Western Illinois Leathernecks",
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
         "score": "0"
       }
     },
     {
-      "id": "401918837",
-      "name": "Belmont Bruins at Vanderbilt Commodores",
-      "shortName": "BEL VS VAN",
-      "date": "2026-12-19T01:30Z",
+      "id": "401915936",
+      "name": "South Carolina Gamecocks at UCLA Bruins",
+      "shortName": "SC VS UCLA",
+      "date": "2026-12-20T01:30Z",
       "state": "pre",
-      "status": "12/18 - 8:30 PM EST",
+      "status": "12/19 - 8:30 PM EST",
       "completed": false,
       "home": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
         "score": "0"
       },
       "away": {
-        "id": "2057",
-        "abbr": "BEL",
-        "name": "Belmont Bruins",
+        "id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401915937",
+      "name": "USC Trojans at Notre Dame Fighting Irish",
+      "shortName": "USC VS ND",
+      "date": "2026-12-20T04:00Z",
+      "state": "pre",
+      "status": "12/19 - 11:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": "0"
+      },
+      "away": {
+        "id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
         "score": "0"
       }
     }
