@@ -1,28 +1,49 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261223",
-  "count": 1,
+  "date": "20261227",
+  "count": 2,
   "games": [
     {
-      "id": "401923024",
-      "name": "UConn Huskies at Villanova Wildcats",
-      "shortName": "CONN @ VILL",
-      "date": "2026-12-23T18:00Z",
-      "state": "in",
-      "status": "8:36 - 3rd",
+      "id": "401912976",
+      "name": "Alcorn State Lady Braves at LSU Tigers",
+      "shortName": "ALCN @ LSU",
+      "date": "2026-12-27T20:00Z",
+      "state": "pre",
+      "status": "12/27 - 3:00 PM EST",
       "completed": false,
       "home": {
-        "id": "222",
-        "abbr": "VILL",
-        "name": "Villanova Wildcats",
-        "score": "40"
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": "0"
       },
       "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "47"
+        "id": "2016",
+        "abbr": "ALCN",
+        "name": "Alcorn State Lady Braves",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401923422",
+      "name": "Mississippi Valley State Devilettes at Ole Miss Rebels",
+      "shortName": "MVSU @ MISS",
+      "date": "2026-12-27T20:00Z",
+      "state": "pre",
+      "status": "12/27 - 3:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": "0"
+      },
+      "away": {
+        "id": "2400",
+        "abbr": "MVSU",
+        "name": "Mississippi Valley State Devilettes",
+        "score": "0"
       }
     }
   ]
