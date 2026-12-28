@@ -1,48 +1,157 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261227",
-  "count": 2,
+  "date": "20261228",
+  "count": 7,
   "games": [
     {
-      "id": "401912976",
-      "name": "Alcorn State Lady Braves at LSU Tigers",
-      "shortName": "ALCN @ LSU",
-      "date": "2026-12-27T20:00Z",
+      "id": "401929061",
+      "name": "Kent State Golden Flashes at Kentucky Wildcats",
+      "shortName": "KENT @ UK",
+      "date": "2026-12-28T20:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "score": "81",
+        "winner": true
+      },
+      "away": {
+        "id": "2309",
+        "abbr": "KENT",
+        "name": "Kent State Golden Flashes",
+        "score": "42",
+        "winner": false
+      }
+    },
+    {
+      "id": "401916023",
+      "name": "Charleston Cougars at Virginia Tech Hokies",
+      "shortName": "COFC @ VT",
+      "date": "2026-12-28T19:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "259",
+        "abbr": "VT",
+        "name": "Virginia Tech Hokies",
+        "score": "88",
+        "winner": true
+      },
+      "away": {
+        "id": "232",
+        "abbr": "COFC",
+        "name": "Charleston Cougars",
+        "score": "52",
+        "winner": false
+      }
+    },
+    {
+      "id": "401911502",
+      "name": "Gardner-Webb Runnin' Bulldogs at South Carolina Gamecocks",
+      "shortName": "GWEB @ SC",
+      "date": "2026-12-28T23:00Z",
       "state": "pre",
-      "status": "12/27 - 3:00 PM EST",
+      "status": "12/28 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
+        "id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
         "score": "0"
       },
       "away": {
-        "id": "2016",
-        "abbr": "ALCN",
-        "name": "Alcorn State Lady Braves",
+        "id": "2241",
+        "abbr": "GWEB",
+        "name": "Gardner-Webb Runnin' Bulldogs",
         "score": "0"
       }
     },
     {
-      "id": "401923422",
-      "name": "Mississippi Valley State Devilettes at Ole Miss Rebels",
-      "shortName": "MVSU @ MISS",
-      "date": "2026-12-27T20:00Z",
+      "id": "401918268",
+      "name": "Syracuse Orange at Duke Blue Devils",
+      "shortName": "SYR @ DUKE",
+      "date": "2026-12-28T23:00Z",
       "state": "pre",
-      "status": "12/27 - 3:00 PM EST",
+      "status": "12/28 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
         "score": "0"
       },
       "away": {
-        "id": "2400",
-        "abbr": "MVSU",
-        "name": "Mississippi Valley State Devilettes",
+        "id": "183",
+        "abbr": "SYR",
+        "name": "Syracuse Orange",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918269",
+      "name": "Notre Dame Fighting Irish at Pittsburgh Panthers",
+      "shortName": "ND @ PITT",
+      "date": "2026-12-29T00:00Z",
+      "state": "pre",
+      "status": "12/28 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "221",
+        "abbr": "PITT",
+        "name": "Pittsburgh Panthers",
+        "score": "0"
+      },
+      "away": {
+        "id": "87",
+        "abbr": "ND",
+        "name": "Notre Dame Fighting Irish",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918839",
+      "name": "Little Rock Trojans at Vanderbilt Commodores",
+      "shortName": "LR @ VAN",
+      "date": "2026-12-29T00:30Z",
+      "state": "pre",
+      "status": "12/28 - 7:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
+        "score": "0"
+      },
+      "away": {
+        "id": "2031",
+        "abbr": "LR",
+        "name": "Little Rock Trojans",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401913926",
+      "name": "Harvard Crimson at Texas Longhorns",
+      "shortName": "HARV @ TEX",
+      "date": "2026-12-29T01:00Z",
+      "state": "pre",
+      "status": "12/28 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "0"
+      },
+      "away": {
+        "id": "108",
+        "abbr": "HARV",
+        "name": "Harvard Crimson",
         "score": "0"
       }
     }
