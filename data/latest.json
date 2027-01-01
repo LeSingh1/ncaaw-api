@@ -1,240 +1,51 @@
 {
   "sport": "basketball",
   "league": "womens-college-basketball",
-  "date": "20261231",
-  "count": 11,
+  "date": "20270101",
+  "count": 2,
   "games": [
     {
-      "id": "401912828",
-      "name": "Texas Longhorns at Georgia Lady Bulldogs",
-      "shortName": "TEX @ UGA",
-      "date": "2026-12-31T19:00Z",
-      "state": "in",
-      "status": "2:32 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "61",
-        "abbr": "UGA",
-        "name": "Georgia Lady Bulldogs",
-        "score": "14"
-      },
-      "away": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": "30"
-      }
-    },
-    {
-      "id": "401918277",
-      "name": "Virginia Tech Hokies at Pittsburgh Panthers",
-      "shortName": "VT @ PITT",
-      "date": "2026-12-31T19:00Z",
+      "id": "401922066",
+      "name": "Iowa Hawkeyes at Michigan State Spartans",
+      "shortName": "IOWA @ MSU",
+      "date": "2027-01-01T19:00Z",
       "state": "in",
       "status": "Halftime",
       "completed": false,
       "home": {
-        "id": "221",
-        "abbr": "PITT",
-        "name": "Pittsburgh Panthers",
-        "score": "28"
+        "id": "127",
+        "abbr": "MSU",
+        "name": "Michigan State Spartans",
+        "score": "27"
       },
       "away": {
-        "id": "259",
-        "abbr": "VT",
-        "name": "Virginia Tech Hokies",
-        "score": "48"
+        "id": "2294",
+        "abbr": "IOWA",
+        "name": "Iowa Hawkeyes",
+        "score": "34"
       }
     },
     {
-      "id": "401918044",
-      "name": "Louisville Cardinals at Boston College Eagles",
-      "shortName": "LOU @ BC",
-      "date": "2026-12-31T17:00Z",
+      "id": "401922067",
+      "name": "Michigan Wolverines at Purdue Boilermakers",
+      "shortName": "MICH @ PUR",
+      "date": "2027-01-01T17:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "103",
-        "abbr": "BC",
-        "name": "Boston College Eagles",
-        "score": "59",
+        "id": "2509",
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
+        "score": "53",
         "winner": false
       },
       "away": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": "78",
+        "id": "130",
+        "abbr": "MICH",
+        "name": "Michigan Wolverines",
+        "score": "81",
         "winner": true
-      }
-    },
-    {
-      "id": "401912827",
-      "name": "Kentucky Wildcats at Florida Gators",
-      "shortName": "UK @ FLA",
-      "date": "2026-12-31T20:00Z",
-      "state": "pre",
-      "status": "12/31 - 3:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "57",
-        "abbr": "FLA",
-        "name": "Florida Gators",
-        "score": "0"
-      },
-      "away": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401918270",
-      "name": "California Golden Bears at Notre Dame Fighting Irish",
-      "shortName": "CAL @ ND",
-      "date": "2026-12-31T22:00Z",
-      "state": "pre",
-      "status": "12/31 - 5:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": "0"
-      },
-      "away": {
-        "id": "25",
-        "abbr": "CAL",
-        "name": "California Golden Bears",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401923030",
-      "name": "UConn Huskies at Xavier Musketeers",
-      "shortName": "CONN @ XAV",
-      "date": "2026-12-31T22:00Z",
-      "state": "pre",
-      "status": "12/31 - 5:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2752",
-        "abbr": "XAV",
-        "name": "Xavier Musketeers",
-        "score": "0"
-      },
-      "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401912830",
-      "name": "Alabama Crimson Tide at South Carolina Gamecocks",
-      "shortName": "ALA @ SC",
-      "date": "2027-01-01T00:00Z",
-      "state": "pre",
-      "status": "12/31 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2579",
-        "abbr": "SC",
-        "name": "South Carolina Gamecocks",
-        "score": "0"
-      },
-      "away": {
-        "id": "333",
-        "abbr": "ALA",
-        "name": "Alabama Crimson Tide",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401912824",
-      "name": "LSU Tigers at Auburn Tigers",
-      "shortName": "LSU @ AUB",
-      "date": "2027-01-01T00:00Z",
-      "state": "pre",
-      "status": "12/31 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2",
-        "abbr": "AUB",
-        "name": "Auburn Tigers",
-        "score": "0"
-      },
-      "away": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401918271",
-      "name": "Duke Blue Devils at Virginia Cavaliers",
-      "shortName": "DUKE @ UVA",
-      "date": "2027-01-01T01:00Z",
-      "state": "pre",
-      "status": "12/31 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "258",
-        "abbr": "UVA",
-        "name": "Virginia Cavaliers",
-        "score": "0"
-      },
-      "away": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401912829",
-      "name": "Oklahoma Sooners at Ole Miss Rebels",
-      "shortName": "OU @ MISS",
-      "date": "2027-01-01T01:00Z",
-      "state": "pre",
-      "status": "12/31 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
-        "score": "0"
-      },
-      "away": {
-        "id": "201",
-        "abbr": "OU",
-        "name": "Oklahoma Sooners",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401912831",
-      "name": "Arkansas Razorbacks at Vanderbilt Commodores",
-      "shortName": "ARK @ VAN",
-      "date": "2027-01-01T02:00Z",
-      "state": "pre",
-      "status": "12/31 - 9:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
-        "score": "0"
-      },
-      "away": {
-        "id": "8",
-        "abbr": "ARK",
-        "name": "Arkansas Razorbacks",
-        "score": "0"
       }
     }
   ]
